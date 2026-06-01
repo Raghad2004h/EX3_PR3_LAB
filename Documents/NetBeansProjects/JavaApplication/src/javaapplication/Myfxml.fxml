@@ -38,9 +38,27 @@
                 </Menu>
                 <Menu mnemonicParsing="false" text="Appearance">
                   <items>
-                    <MenuItem mnemonicParsing="false" text="Font Family" />
-                    <MenuItem mnemonicParsing="false" text="Font Size" />
-                    <MenuItem mnemonicParsing="false" text="Font Style" />
+                    <Menu mnemonicParsing="false" text="Font Family">
+                        <items>
+                          <MenuItem mnemonicParsing="false" onAction="#changeFontArial" text="Arial" />
+                          <MenuItem mnemonicParsing="false" onAction="#changeFontTimes" text="Times New Roman" />
+                          <MenuItem mnemonicParsing="false" onAction="#changeFontCourier" text="Courier New" />
+                        </items>
+                    </Menu>
+                    <Menu mnemonicParsing="false" text="Font Size">
+                        <items>
+                          <MenuItem mnemonicParsing="false" onAction="#changeSizeSmall" text="Small (12px)" />
+                          <MenuItem mnemonicParsing="false" onAction="#changeSizeMedium" text="Medium (16px)" />
+                          <MenuItem mnemonicParsing="false" onAction="#changeSizeLarge" text="Large (20px)" />
+                        </items>
+                    </Menu>
+                    <Menu mnemonicParsing="false" text="Font Style">
+                        <items>
+                          <MenuItem mnemonicParsing="false" onAction="#changeStyleNormal" text="Normal" />
+                          <MenuItem mnemonicParsing="false" onAction="#changeStyleBold" text="Bold" />
+                          <MenuItem mnemonicParsing="false" onAction="#changeStyleItalic" text="Italic" />
+                        </items>
+                    </Menu>
                   </items>
                 </Menu>
                 <Menu mnemonicParsing="false" text="Help">

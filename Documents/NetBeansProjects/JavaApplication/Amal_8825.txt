@@ -1,0 +1,16 @@
+Name: Amal
+Address: Rafah
+Phone: 05912345678
+Marital Status: Divorced
+Birthdate: 2008-06-05
+Skills: [CSS, Python, HTML]
+Cover Letter:
+Raghad Haniya
+220221528
+my gitHub
+https://github.com/Raghad2004h/Taskapp-JavaFX.git
+
+my video
+https://youtu.be/SA22cSkjUMI?si=9q0PHBnq0Uv6DCDG
+
+Image: circle.png

@@ -1,0 +1,13 @@
+Name: Raghad
+Address: Gaza
+Phone: 05612121212
+Marital Status: Single
+Birthdate: 2004-12-31
+Skills: [Java, HTML, CSS, JavaScript]
+Cover Letter:
+Hello, My name is Raghad
+My age is 21
+
+Bye.         
+
+Image: pexels-ahmedadly-1270184.jpg

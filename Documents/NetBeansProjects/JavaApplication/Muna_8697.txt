@@ -1,0 +1,13 @@
+Name: Muna
+Address: London
+Phone: 59654555
+Marital Status: Married
+Birthdate: 2004-06-04
+Skills: [Java, CSS, Python]
+Cover Letter:
+Hello my name is Muna
+Iam 30 years old
+I live in London
+Bye...
+
+Image: circle.png

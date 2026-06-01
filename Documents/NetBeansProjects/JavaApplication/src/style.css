@@ -1,0 +1,36 @@
+.root {
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+}
+
+#rootPane, #rootBorder, .scroll-pane, .scroll-pane > .viewport, .scroll-pane .anchor-pane {
+    -fx-background-color: transparent;
+}
+
+.titled-pane > .title {
+    -fx-background-color: #2f80ed;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.button {
+    -fx-background-color: #2f80ed;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #1c6dd0;
+}
+
+.text-field, .text-area, .date-picker {
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+    -fx-border-color: #bcccdc;
+}
+
+.text-field:focused, .text-area:focused {
+    -fx-border-color: #2f80ed;
+}

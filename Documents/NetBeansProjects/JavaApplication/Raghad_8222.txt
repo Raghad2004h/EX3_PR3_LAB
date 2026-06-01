@@ -1,0 +1,13 @@
+Name: Raghad
+Address: Gaza
+Phone: 222222222222
+Marital Status: Married
+Birthdate: 2004-12-31
+Skills: [HTML]
+Cover Letter:
+Hello, My name is Raghad
+My age is 21
+
+Bye.         
+
+Image: pexels-ahmedadly-1270184.jpg

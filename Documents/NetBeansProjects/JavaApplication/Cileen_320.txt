@@ -1,0 +1,16 @@
+Name: Cileen
+Address: Italy
+Phone: 96312345
+Marital Status: Married
+Birthdate: 2005-06-10
+Skills: [Java, CSS]
+Cover Letter:
+Raghad Haniya
+220221528
+my gitHub
+https://github.com/Raghad2004h/Taskapp-JavaFX.git
+
+my video
+https://youtu.be/SA22cSkjUMI?si=9q0PHBnq0Uv6DCDG
+
+Image: right_stick.png

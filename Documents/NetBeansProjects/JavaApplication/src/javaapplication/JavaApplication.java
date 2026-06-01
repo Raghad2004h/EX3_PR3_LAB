@@ -10,21 +10,21 @@ import javafx.stage.Stage;
  * Raghad Haniya
  * 220221528
  */
-public class JavaApplication extends Application{
+public class JavaApplication extends Application {
 
-    /**
-     * @param args the command line arguments
-     */
     public static void main(String[] args) {
         launch(args);
-     }
+    }
 
     @Override
     public void start(Stage stage) throws Exception {
         Parent p = FXMLLoader.load(getClass().getResource("Myfxml.fxml"));
         Scene s = new Scene(p);
+        
+        s.getStylesheets().add(getClass().getResource("/style.css").toExternalForm());
+        
+        stage.setTitle("Job Application System");
         stage.setScene(s);
         stage.show();
     }
-    
 }
